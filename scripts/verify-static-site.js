@@ -227,9 +227,11 @@ function assertSingleSourceRoutes() {
 function assertCatchQrFlow() {
   assertContains('home.js', 'src="/assets/fishfull-demo-qr.svg?v=20260710"', 'visible catch QR asset');
   assertContains('home.js', "qrHref: '/catch'", 'catch profile QR destination');
-  assertContains('home.js', 'oceanSceneTemplate', 'clear ocean scene source');
-  assertContains('home.js', 'sea-plants', 'seaweed illustration');
-  assertContains('home.js', 'scene-creature', 'fish illustration');
+  assertContains('home.js', 'harborPhotoTemplate', 'documentary harbor image');
+  assertContains('home.js', 'Taiwankengo / Wikimedia Commons', 'photograph attribution');
+  assertContains('home.js', 'CC BY-SA 4.0', 'photograph license');
+  assertContains('home.js', 'editorial-route-link', 'native accessible route links');
+  assertContains('home-ocean-theme.css', 'prefers-reduced-motion', 'reduced motion support');
   assertContains('catch.html', 'TRACEABILITY', 'catch traceability section');
   assertContains('catch.html', '/ar?fish=bream#fishfull-ar-stage', 'catch-to-AR route');
   assertContains('assets/fishfull-demo-qr.svg', 'viewBox="0 0 37 37"', 'stable QR viewBox');
