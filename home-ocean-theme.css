@@ -113,3 +113,50 @@ body:is([data-page="fish"],[data-page="recipes"],[data-page="feedback"]) :is(.ac
   body .fishfull-shared-header [data-fishfull-nav-signature] a{padding:8px!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.page-home *{animation:none!important;transition:none!important}}
+
+/* Field guide, harbor maps and team page have their own reading rhythm. */
+.page-home .qr-image-link{width:100%!important;min-height:0!important}
+.page-home .qr-image-link img{height:auto!important}
+body[data-page="idea-spirit"] :is(.hero-copy,.team-section,.promise-section,.spirit-section,.member-card,.promise,.spirit-audience-card,.spirit-principle-card,.spirit-route-card){
+  background:var(--ff-white)!important;border:1px solid var(--ff-line)!important;border-radius:2px!important;box-shadow:none!important
+}
+body[data-page="idea-spirit"] :is(.hero h1,.spirit-heading h2,.section-head h2){
+  font-family:var(--ff-serif);font-weight:600!important;color:var(--ff-green)!important;line-height:1.4!important;letter-spacing:.02em!important;font-size:clamp(28px,4vw,48px)!important
+}
+body[data-page="idea-spirit"] :is(.hero-lead,.spirit-heading p,.spirit-audience-card p,.spirit-principle-card p,.spirit-route-card p,.member-card .intro){
+  color:var(--ff-muted)!important;font-weight:400!important;line-height:1.85!important
+}
+body[data-page="idea-spirit"] .hero-art{background:var(--ff-green)!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-height:0!important;justify-content:center}
+body[data-page="idea-spirit"] .hero-art::before,body[data-page="idea-spirit"] .hero-art::after{content:none!important}
+body[data-page="idea-spirit"] .hero-chips{display:none}
+body[data-page="idea-spirit"] .crew-number{position:static!important}
+body[data-page="idea-spirit"] .crew-number :is(b,span){color:var(--ff-white)!important}
+body[data-page="idea-spirit"] .art-copy{background:var(--ff-white)!important;border-radius:2px!important;box-shadow:none!important;backdrop-filter:none!important}
+body[data-page="idea-spirit"] .pulse-grid article{background:transparent!important;border-radius:0!important;border-color:#a4b4aa!important;backdrop-filter:none!important}
+body[data-page="idea-spirit"] .spirit-index{background:none!important;color:var(--ff-accent)!important;border-radius:0!important;justify-content:start;padding:0!important}
+body[data-page="idea-spirit"] :is(.member-card,.spirit-route-card):hover{transform:none!important;box-shadow:none!important}
+body[data-page="idea-spirit"] .portrait-wrap{border-radius:2px!important}
+body[data-page="map"] :is(.page-hero,.content-section,.location-card,.osm-panel){
+  background:var(--ff-white)!important;border-color:var(--ff-line)!important;border-radius:3px!important;box-shadow:none!important
+}
+body[data-page="map"] .page-hero{display:block!important;padding:clamp(20px,4vw,34px)!important}
+body[data-page="map"] :is(.hero-card,.badge-row){display:none}
+body[data-page="map"] :is(.page-hero h1,.section-heading h2){font-family:var(--ff-serif);color:var(--ff-green)!important;font-size:clamp(27px,4vw,44px)!important;line-height:1.35!important;letter-spacing:.01em!important;font-weight:600!important}
+body[data-page="map"] :is(.hero-text p,.section-heading p,.location-card p){color:var(--ff-muted)!important;font-weight:400!important;line-height:1.75!important}
+body[data-page="map"] .filter-chip{border-radius:3px!important;box-shadow:none!important}
+body[data-page="fishing"] :is(.fishing-hero,.fishing-map-panel,.fishing-side-panel,.fishing-resource-card,.fishing-checklist,.fishing-ethics){
+  background:var(--ff-white)!important;border-color:var(--ff-line)!important;border-radius:3px!important;box-shadow:none!important
+}
+body[data-page="fishing"] :is(.fishing-hero h1,.fishing-section-top h2){font-family:var(--ff-serif);color:var(--ff-green)!important;font-weight:600!important;line-height:1.4!important;letter-spacing:0!important}
+body[data-page="fishing"] .fishing-hero h1{font-size:clamp(30px,4vw,48px)!important}
+body[data-page="fishing"] .fishing-hero-art{background:var(--ff-green)!important;border-radius:3px!important;box-shadow:none!important}
+body[data-page="fishing"] :is(.hero-glow,.hero-sun,.hero-horizon,.hero-water,.fishing-rod,.fishing-line,.fishing-float){animation:none!important}
+body[data-page="fishing"] .fishing-lead{color:var(--ff-muted)!important;font-weight:400!important;line-height:1.8!important}
+body:has(.fish-card .fish-name){background:var(--ff-paper)!important;font-family:var(--ff-sans)}
+body:has(.fish-card .fish-name) :is(.card,.fact,.item,.recipe,.notice){background:var(--ff-white)!important;border-color:var(--ff-line)!important;border-radius:3px!important;box-shadow:none!important}
+body:has(.fish-card .fish-name) .fish-card{background:var(--ff-green)!important}
+body:has(.fish-card .fish-name) :is(h1,.section h2){font-family:var(--ff-serif);font-weight:600!important;color:var(--ff-green)!important;line-height:1.4!important;letter-spacing:.01em!important}
+body:has(.fish-card .fish-name) h1{font-size:clamp(30px,5vw,52px)!important}
+body:has(.fish-card .fish-name) .lead{color:var(--ff-muted)!important;font-weight:400!important}
+body:has(.fish-card .fish-name) .cta{border-radius:3px!important;background:var(--ff-green)!important;box-shadow:none!important}
+body:has(.fish-card .fish-name) .cta.secondary{background:var(--ff-white)!important;color:var(--ff-green)!important;border:1px solid var(--ff-line)!important}
