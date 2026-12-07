@@ -93,6 +93,9 @@ function normalizeBuiltHtml(dir = PUBLIC_DIR) {
       .replace(/SUSTAINABLE CATCH MAP/gi, BRAND_EN)
       .replace(/<title>([\s\S]*?)<\/title>/i, (_match, title) => `<title>${normalizeTitle(title)}</title>`);
 
+    if (!content.includes('home-ocean-theme.css')) {
+      content = content.replace(/<\/head>/i, '<link rel="stylesheet" href="/home-ocean-theme.css">\n</head>');
+    }
     content = injectSharedScript(content, BRAND_SHELL);
     content = injectSharedScript(content, COMPANY_NAV);
     fs.writeFileSync(target, content, 'utf8');
