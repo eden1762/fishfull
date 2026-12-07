@@ -15,29 +15,29 @@
         { label: '零失敗食譜', href: '/pages/recipes.html' },
         { label: '十秒回饋', href: '/pages/feedback.html' }
       ],
-      eyebrow: '掃履歷・看真魚・找好店・帶食譜回家',
-      headline: '掃一下，這條魚從哪來、怎麼挑、怎麼煮都看得懂',
-      intro: 'FishFull 漁有料把魚貨履歷、魚種介紹、料理方式、AR 真魚查看與附近買點排成一條順手路線。消費者買得更安心，魚販更好介紹，漁業夥伴也能把好魚的故事說清楚。',
-      noSpin: '最快玩法：掃 QR 看完整魚貨小卡；想先認魚，就直接打開 AR，把魚放進眼前的空間慢慢看。',
-      qrTitle: '現場先掃這張魚貨 QR',
-      qrBody: '這張示範 QR 會打開一份完整魚貨小卡：看批次履歷、魚種特色、新鮮挑法、料理建議，再一鍵進 AR 看魚的實際外型。',
+      eyebrow: '台灣的海，日常的餐桌',
+      headline: '認識一尾魚，走近一片海。',
+      intro: '今天市場有什麼魚？牠從哪裡來，又適合怎麼料理？我們從魚貨來源、漁港與家常料理出發，陪你在日常買魚時，多認識一點台灣的海。',
+      noSpin: '從下一次買魚開始，問問產地、漁法和當季漁獲。',
+      qrTitle: '魚貨履歷｜掃一掃，認識這尾魚',
+      qrBody: '這是魚貨履歷的示範。可以查看批次資訊、魚種特色、挑選方法及料理建議，也可以用 AR 認識魚的外型。',
       qrCta: '打開魚貨小卡 →',
       qrAlt: 'FishFull 漁有料魚貨履歷示範 QR Code',
       qrHref: '/catch',
       qrSteps: ['看批次履歷', '認識魚種', '學挑新鮮', '選料理方式', 'AR 看真魚'],
-      visualTitle: '從海裡到餐桌，一路都看得見',
-      visualText: '海浪帶來當季漁獲，魚販把來源與鮮度說清楚，消費者再用 AR 認魚、用食譜把好魚端上桌。',
+      visualTitle: '海邊的日常',
+      visualText: '漁港連著市場，也連著每一戶人家的餐桌。認識魚的來處，是親近海洋的一種方式。',
       visualTags: ['魚貨履歷', 'AR 認魚', '附近買點', '店家 VR', '家常食譜'],
-      actionTitle: '你現在想從哪一步開始？',
-      actionHint: '掃履歷、看真魚、找魚、找店、看食譜與回饋，都整理成手機上一點就到的入口。',
-      routeEyebrow: 'START HERE',
+      actionTitle: '今天，想怎麼吃魚？',
+      actionHint: '從認識魚種到市場採買，再到家裡開伙。依照你現在需要的資訊慢慢逛。',
+      routeEyebrow: 'MARKET & TABLE',
       actions: [
-        { tone: 'blue', href: '/catch', number: '01', title: '掃碼看魚貨', subtitle: '履歷、介紹、挑法、料理一次看', badge: '最快上手', description: '適合魚攤、店家與活動現場。客人掃一下，就能知道這批魚從哪來、怎麼挑、怎麼煮。' },
-        { tone: 'orange', href: '/ar#fishfull-ar-stage', number: '02', title: 'AR 看真魚', subtitle: '只看魚的完整外型，畫面乾淨不擋魚', badge: '手機必玩', description: '選魚種、拖曳旋轉，再開相機把魚放進現場。沒有資訊卡蓋住畫面，認魚更直覺。' },
-        { tone: 'pink', href: '/pages/fish.html', number: '03', title: '找想買的魚', subtitle: '不知道買哪條，就先看今日主推魚', badge: '選魚不尷尬', description: '用口感、份量、現場問法與料理搭配，讓第一次買魚的人少一點猶豫。' },
-        { tone: 'blue', href: '/pages/map.html', number: '04', title: '找附近合作點', subtitle: '看市場、魚市、餐廳與漁港，還能逛 VR', badge: '直接去買', description: '點店家看位置與 VR 示範場景，先逛一圈，再打開導航去現場。' },
-        { tone: 'orange', href: '/pages/recipes.html', number: '05', title: '拿零失敗食譜', subtitle: '清蒸、乾煎、煮湯，今晚就能上桌', badge: '不翻車', description: '買之前先知道怎麼煮，讓「我不會」變成「今晚可以試」。' },
-        { tone: 'pink', href: '/pages/feedback.html', number: '06', title: '留下十秒回饋', subtitle: '買或沒買都能回一句現場真話', badge: '快速記錄', description: '讓店家知道哪段介紹最有用，也讓下一次推薦更貼近大家真的想吃的魚。' }
+        { tone: 'blue', href: '/catch', number: '01', title: '掃碼看魚貨', subtitle: '看看魚的來處', badge: '最快上手', description: '適合魚攤、店家與活動現場。客人掃一下，就能知道這批魚從哪來、怎麼挑、怎麼煮。' },
+        { tone: 'orange', href: '/ar#fishfull-ar-stage', number: '02', title: 'AR 看真魚', subtitle: '認識魚的外型', badge: '手機必玩', description: '選擇魚種、旋轉模型，或開啟相機觀察魚身。' },
+        { tone: 'pink', href: '/pages/fish.html', number: '03', title: '找想買的魚', subtitle: '從午仔魚開始', badge: '選魚不尷尬', description: '了解魚肉口感、適合份量，以及在魚攤可以怎麼問。' },
+        { tone: 'blue', href: '/pages/map.html', number: '04', title: '附近買魚', subtitle: '走一趟市場或漁港', badge: '直接去買', description: '查看地址、導航及 VR 示範場景。' },
+        { tone: 'orange', href: '/pages/recipes.html', number: '05', title: '家常魚食譜', subtitle: '三道家常魚料理', badge: '不翻車', description: '清蒸、乾煎或煮湯，依照家裡的材料挑一道菜。' },
+        { tone: 'pink', href: '/pages/feedback.html', number: '06', title: '十秒回饋', subtitle: '聊聊你的買魚經驗', badge: '快速記錄', description: '買了什麼魚？有哪個地方不太清楚？歡迎留下你的想法。' }
       ],
       stats: [
         { value: '1 掃', label: '開啟完整魚貨小卡' },
@@ -58,28 +58,28 @@
         { label: 'Easy Recipes', href: '/pages/recipes.html' },
         { label: 'Quick Feedback', href: '/pages/feedback.html' }
       ],
-      eyebrow: 'Trace the catch · See the fish · Find a spot · Cook with confidence',
-      headline: 'One scan shows where the catch came from, what it is, and how to cook it',
-      intro: 'FishFull puts catch history, species notes, cooking ideas, a clean AR fish view, and nearby seafood spots into one easy flow. Shoppers get confidence, fishmongers get a clearer story, and seafood producers can show the value behind each catch.',
-      noSpin: 'Fastest route: scan the catch QR for the full story. Want to recognize the fish first? Open AR and place the fish in your space.',
+      eyebrow: 'TAIWAN · SEAFOOD · EVERYDAY LIFE',
+      headline: 'Know the fish. Get closer to the sea.',
+      intro: 'What is at the market today? Where did the fish come from, and how might we cook it? Explore Taiwan’s seafood, fishing harbors and everyday cooking with FishFull.',
+      noSpin: 'Next time you buy fish, ask where it came from, how it was caught and what is in season.',
       qrTitle: 'Scan this catch QR demo',
       qrBody: 'The demo catch page includes batch history, species highlights, freshness checks, cooking ideas, and a one-tap AR view of the fish.',
       qrCta: 'Open the catch card →',
       qrAlt: 'FishFull demo catch traceability QR code',
       qrHref: '/catch',
       qrSteps: ['Catch history', 'Species guide', 'Freshness check', 'Cooking ideas', 'AR fish view'],
-      visualTitle: 'From the sea to your table, the story stays visible',
-      visualText: 'Seasonal catch comes in with the tide, fishmongers explain origin and freshness, and shoppers use AR and easy recipes to turn a good fish into dinner.',
+      visualTitle: 'Life by the harbor',
+      visualText: 'Harbors connect markets with our kitchens. Knowing where our fish comes from is one way to get closer to the sea.',
       visualTags: ['Catch history', 'AR fish view', 'Nearby spots', 'Store VR', 'Easy recipes'],
-      actionTitle: 'Where do you want to start?',
-      actionHint: 'Scan the catch, view the fish, find a species, visit a seafood spot, grab a recipe, or leave quick feedback.',
+      actionTitle: 'What shall we cook today?',
+      actionHint: 'Find a fish, visit a market, or choose a recipe. Start with what you need today.',
       routeEyebrow: 'START HERE',
       actions: [
         { tone: 'blue', href: '/catch', number: '01', title: 'Scan the Catch', subtitle: 'History, species, freshness, and cooking in one place', badge: 'Fastest start', description: 'Made for seafood counters, shops, and events. One scan gives shoppers a clear, useful catch story.' },
         { tone: 'orange', href: '/ar#fishfull-ar-stage', number: '02', title: 'View Fish in AR', subtitle: 'A clean full-fish view with nothing covering the model', badge: 'Phone favorite', description: 'Pick a species, rotate the full fish, then open the camera and place it in your space. No info cards blocking the view.' },
         { tone: 'pink', href: '/pages/fish.html', number: '03', title: 'Find a Fish', subtitle: 'Start with one featured catch for today', badge: 'Easy choice', description: 'Use flavor, portions, counter questions, and recipe pairings to make seafood shopping feel less intimidating.' },
-        { tone: 'blue', href: '/pages/map.html', number: '04', title: 'Find Seafood Spots', subtitle: 'Explore markets, restaurants, ports, and fish markets with VR demos', badge: 'Go get it', description: 'Open a shop card, try its walk-through demo, then launch directions when you are ready to visit.' },
-        { tone: 'orange', href: '/pages/recipes.html', number: '05', title: 'Grab an Easy Recipe', subtitle: 'Steam, pan-fry, or make soup tonight', badge: 'Low-stress cooking', description: 'Knowing the cooking plan before you buy turns “I cannot cook fish” into “I can make this tonight.”' },
+        { tone: 'blue', href: '/pages/map.html', number: '04', title: 'Buy Seafood Nearby', subtitle: 'Explore markets, restaurants, ports, and fish markets with VR demos', badge: 'Go get it', description: 'Open a shop card, try its walk-through demo, then launch directions when you are ready to visit.' },
+        { tone: 'orange', href: '/pages/recipes.html', number: '05', title: 'Everyday Fish Recipes', subtitle: 'Steam, pan-fry, or make soup tonight', badge: 'Low-stress cooking', description: 'Knowing the cooking plan before you buy turns “I cannot cook fish” into “I can make this tonight.”' },
         { tone: 'pink', href: '/pages/feedback.html', number: '06', title: 'Leave Quick Feedback', subtitle: 'Share one honest seafood-shopping note', badge: 'Quick check-in', description: 'Help seafood sellers learn which details made the choice easier and what shoppers want next.' }
       ],
       stats: [
@@ -95,7 +95,7 @@
   }
 
   function escapeHtml(value) {
-    return window.SCMLanguage ? window.SCMLanguage.escapeHtml(value) : String(value);
+    return window.SCMLanguage ? window.SCMLanguage.escapeHtml(value) : String(value).replace(/[&<>"']/g, function (ch) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]; });
   }
 
   function logoAlt(currentLang) {
@@ -110,16 +110,12 @@
 
   function actionsTemplate(actions) {
     return actions.map(function (item) {
-      var aria = item.title + ' / ' + item.subtitle + ' / ' + item.badge;
       return [
-        '<article class="route-card route-' + escapeHtml(item.tone) + '" data-href="' + escapeHtml(item.href) + '" tabindex="0">',
-          '<div class="route-meta">',
-            '<span class="route-number">' + escapeHtml(item.number) + '</span>',
-            '<span class="route-badge">' + escapeHtml(item.badge) + '</span>',
-          '</div>',
-          '<input type="button" class="route-button" value="' + escapeHtml(item.title) + '" aria-label="' + escapeHtml(aria) + '" data-href="' + escapeHtml(item.href) + '">',
-          '<h2>' + escapeHtml(item.subtitle) + '</h2>',
-          '<p>' + escapeHtml(item.description) + '</p>',
+        '<article class="route-card route-' + escapeHtml(item.tone) + '">',
+          '<span class="route-number" aria-hidden="true">' + escapeHtml(item.number) + '</span>',
+          '<div class="route-content"><h3><a class="editorial-route-link" href="' + escapeHtml(item.href) + '">' + escapeHtml(item.title) + ' <span aria-hidden="true">→</span></a></h3>',
+          '<p class="route-subtitle">' + escapeHtml(item.subtitle) + '</p>',
+          '<p>' + escapeHtml(item.description) + '</p></div>',
         '</article>'
       ].join('');
     }).join('');
@@ -160,49 +156,13 @@
     ].join('');
   }
 
-  function oceanSceneTemplate() {
+  function harborPhotoTemplate(currentLang) {
+    var zh = currentLang !== 'en';
     return [
-      '<svg class="ocean-scene" viewBox="0 0 800 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">',
-        '<defs>',
-          '<linearGradient id="seaSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaffff"/><stop offset=".48" stop-color="#bfeef5"/><stop offset=".49" stop-color="#59c7d0"/><stop offset="1" stop-color="#087d91"/></linearGradient>',
-          '<linearGradient id="fishTeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#71e0c1"/><stop offset="1" stop-color="#078b7a"/></linearGradient>',
-          '<linearGradient id="fishBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fe4ff"/><stop offset="1" stop-color="#0879b5"/></linearGradient>',
-          '<linearGradient id="fishGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe46d"/><stop offset="1" stop-color="#ef9c19"/></linearGradient>',
-        '</defs>',
-        '<rect width="800" height="620" fill="url(#seaSky)"/>',
-        '<circle cx="650" cy="90" r="54" fill="#fff6b0" opacity=".9"/>',
-        '<g class="wave-lines" fill="none" stroke="#ffffff" stroke-linecap="round">',
-          '<path d="M-40 290 C80 235 160 335 280 280 S490 240 610 290 S760 330 860 270" stroke-width="22" opacity=".88"/>',
-          '<path d="M-60 326 C70 282 160 366 300 322 S520 284 660 330 S780 356 870 315" stroke-width="9" opacity=".62"/>',
-        '</g>',
-        '<g class="scene-creature creature-one" transform="translate(470 215)">',
-          '<ellipse cx="0" cy="0" rx="88" ry="43" fill="url(#fishTeal)"/>',
-          '<path d="M76 -8 L132 -48 L121 2 L134 46 L76 12 Z" fill="#087d79"/>',
-          '<path d="M-12 -39 Q16 -72 44 -38" fill="#41b8a0"/>',
-          '<path d="M-8 39 Q18 72 46 35" fill="#087d79" opacity=".85"/>',
-          '<circle cx="-48" cy="-8" r="10" fill="#fff"/><circle cx="-48" cy="-8" r="4" fill="#14384b"/>',
-          '<path d="M-69 12 Q-54 24 -38 13" fill="none" stroke="#075b66" stroke-width="4" stroke-linecap="round"/>',
-        '</g>',
-        '<g class="scene-creature creature-two" transform="translate(245 380) scale(.72)">',
-          '<ellipse cx="0" cy="0" rx="88" ry="43" fill="url(#fishBlue)"/>',
-          '<path d="M76 -8 L132 -48 L121 2 L134 46 L76 12 Z" fill="#086b9d"/>',
-          '<path d="M-5 -39 Q18 -72 48 -35" fill="#45b8df"/>',
-          '<circle cx="-48" cy="-8" r="10" fill="#fff"/><circle cx="-48" cy="-8" r="4" fill="#14384b"/>',
-        '</g>',
-        '<g class="scene-creature creature-three" transform="translate(590 430) scale(.58)">',
-          '<ellipse cx="0" cy="0" rx="88" ry="43" fill="url(#fishGold)"/>',
-          '<path d="M76 -8 L132 -48 L121 2 L134 46 L76 12 Z" fill="#e88e14"/>',
-          '<path d="M-5 -39 Q18 -72 48 -35" fill="#ffc83f"/>',
-          '<circle cx="-48" cy="-8" r="10" fill="#fff"/><circle cx="-48" cy="-8" r="4" fill="#14384b"/>',
-        '</g>',
-        '<g class="sea-plants" fill="none" stroke-linecap="round">',
-          '<path d="M55 620 C28 548 86 520 58 442 C38 388 72 354 78 315" stroke="#0b7c63" stroke-width="22"/>',
-          '<path d="M110 620 C148 545 90 510 128 438 C151 394 122 352 136 320" stroke="#21a97d" stroke-width="18"/>',
-          '<path d="M735 620 C770 555 712 517 742 452 C764 406 730 370 748 325" stroke="#0b7c63" stroke-width="23"/>',
-          '<path d="M680 620 C645 548 704 500 672 430 C653 389 684 356 670 320" stroke="#2bbd88" stroke-width="17"/>',
-        '</g>',
-        '<g fill="#e7c97c" opacity=".9"><circle cx="175" cy="560" r="8"/><circle cx="205" cy="584" r="5"/><circle cx="626" cy="565" r="7"/><circle cx="655" cy="592" r="5"/></g>',
-      '</svg>'
+      '<figure class="harbor-photo">',
+        '<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2021_Wang_Hai_Xiang_Fishing_Port_in_Keelung_d.jpg/960px-2021_Wang_Hai_Xiang_Fishing_Port_in_Keelung_d.jpg" width="960" height="640" fetchpriority="high" decoding="async" referrerpolicy="no-referrer" alt="' + (zh ? '基隆望海巷漁港，山腳下的港灣與漁船' : 'Fishing boats in Wang Hai Xiang harbor, Keelung, Taiwan') + '">',
+        '<figcaption>' + (zh ? '基隆・望海巷漁港（2021）' : 'Wang Hai Xiang harbor, Keelung (2021)') + ' · <a href="https://commons.wikimedia.org/wiki/File:2021_Wang_Hai_Xiang_Fishing_Port_in_Keelung_d.jpg">Taiwankengo / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption>',
+      '</figure>'
     ].join('');
   }
 
@@ -234,13 +194,13 @@
             '<h1 id="home-title">' + escapeHtml(text.headline) + '</h1>',
             '<p class="hero-intro">' + escapeHtml(text.intro) + '</p>',
             '<div class="no-spin-note">' + escapeHtml(text.noSpin) + '</div>',
-            qrDemoTemplate(text),
-            '<div class="hero-stats" aria-label="FishFull highlights">' + statsTemplate(text.stats) + '</div>',
+            '<a class="editorial-about-link" href="/idea">' + (currentLang === 'en' ? 'Meet FishFull' : '認識漁有料與我們的理念') + ' <span aria-hidden="true">→</span></a>',
           '</section>',
           '<section class="coast-panel" aria-label="' + escapeHtml(text.visualTitle) + '">',
-            oceanSceneTemplate(),
-            '<div class="coast-card"><h2>' + escapeHtml(text.visualTitle) + '</h2><p>' + escapeHtml(text.visualText) + '</p><div class="coast-tags">' + tagsTemplate(text.visualTags) + '</div></div>',
+            harborPhotoTemplate(currentLang),
+            '<div class="coast-card"><h2>' + escapeHtml(text.visualTitle) + '</h2><p>' + escapeHtml(text.visualText) + '</p></div>',
           '</section>',
+          qrDemoTemplate(text),
           '<section class="route-panel" aria-labelledby="route-title">',
             '<div class="route-heading"><p class="eyebrow">' + escapeHtml(text.routeEyebrow) + '</p><h2 id="route-title">' + escapeHtml(text.actionTitle) + '</h2><p>' + escapeHtml(text.actionHint) + '</p></div>',
             '<div class="route-grid">' + actionsTemplate(text.actions) + '</div>',
